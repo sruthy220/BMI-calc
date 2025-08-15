@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bmi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: linear-gradient(-45deg, #fffdfd, #101010, #2d1e48, #fafafa);
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease infinite;
+  height: 100vh;
+  padding: 20px; 
+}
+
+.bmiimage {
+  max-width: 100%;
+  height: auto;
+}
+
+.input1,
+.input2,
+.input3
+ {
+  padding: 18px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 300px; /* Keep it from stretching too wide */
+  border-radius: 10px;
+  border: none;
+}
+
+.input4 {
+  background-color: rgb(147, 134, 232);
+  padding: 18px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+  border: none;
+}
+
+.Calculate {
+  padding: 15px 20px;
+  background-color: #ffeb3b;
+  border-radius: 14px;
+  display: inline-block;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+body.back {
+  background-color: #f4f3f7;
+}
+
+/* / Gradient ------------ */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Responsive --------------------------------------------- */
+@media (max-width: 480px) {
+  .input1,
+  .input2,
+  .input3,
+  .input4 {
+    padding: 14px;
+    max-width: 90%;
+  }
+
+  .Calculate {
+    width: auto;
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bmi {
+    height: auto; 
+    padding: 40px 20px;
+  }
+}
